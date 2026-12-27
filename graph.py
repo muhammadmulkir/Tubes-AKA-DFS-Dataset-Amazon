@@ -114,7 +114,7 @@ def benchmark(adj, runs):
         start = time.perf_counter()
         connected_components_iterative(adj)
         iterative_ms.append((time.perf_counter() - start) * 1000)
-    return sum(recursive_ms) / runs, sum(iterative_ms) / runs
+    return recursive_ms, iterative_ms
 
 
 def format_int(value):
@@ -147,7 +147,9 @@ def main():
     isolated_vertices = sum(1 for node in adj if not adj[node])
     singleton_components = sum(1 for component in components if len(component) == 1)
 
-    avg_recursive, avg_iterative = benchmark(adj, BENCHMARK_RUNS)
+    recursive_ms, iterative_ms = benchmark(adj, BENCHMARK_RUNS)
+    avg_recursive = sum(recursive_ms) / len(recursive_ms)
+    avg_iterative = sum(iterative_ms) / len(iterative_ms)
 
     print_environment()
     print("\nRingkasan graf:")
@@ -168,8 +170,10 @@ def main():
     print("  DFS recursive == iterative    : ya")
 
     print(f"\nBenchmark ({BENCHMARK_RUNS} kali, di luar preprocessing):")
-    print("| Pengujian | DFS Recursive | DFS Iterative |")
+    print("| Pengujian | DFS Recursive (ms) | DFS Iterative (ms) |")
     print("|---|---:|---:|")
+    for run, (rec, itr) in enumerate(zip(recursive_ms, iterative_ms), start=1):
+        print(f"| {run} | {rec:.4f} | {itr:.4f} |")
     print(f"| Average execution time (ms) | {avg_recursive:.4f} | {avg_iterative:.4f} |")
 
 
