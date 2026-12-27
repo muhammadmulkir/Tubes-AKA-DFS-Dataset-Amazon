@@ -1,4 +1,0 @@
-Pyodide 0.27.7, unmodified distribution from the pyodide npm package.
-License: Mozilla Public License 2.0 (MPL-2.0.txt).
-Corresponding source: https://github.com/pyodide/pyodide/tree/0.27.7
-Python standard library: see Python-LICENSE.txt.
