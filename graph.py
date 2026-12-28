@@ -169,6 +169,11 @@ def main():
     print(f"  Komponen berukuran 1 simpul   : {format_int(singleton_components)}")
     print("  DFS recursive == iterative    : ya")
 
+    print("\nKompleksitas waktu DFS:")
+    print("  Time complexity  : O(V + E)")
+    print(f"  V + E            : {format_int(vertex_count)} + "
+          f"{format_int(edge_count)} = {format_int(vertex_count + edge_count)}")
+
     print(f"\nBenchmark ({BENCHMARK_RUNS} kali, di luar preprocessing):")
     print("| Pengujian | DFS Recursive (ms) | DFS Iterative (ms) |")
     print("|---|---:|---:|")

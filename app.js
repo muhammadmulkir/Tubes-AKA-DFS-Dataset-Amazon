@@ -15,6 +15,7 @@ function showGraph(stats) {
   $('#outsidePct').textContent = pct(stats.outside);
   $('#isolatedPct').textContent = pct(stats.isolated);
   $('#density').textContent = stats.density.toFixed(5).replace('.',',');
+  $('#totalOps').textContent = number(stats.vertices + stats.edges);
   $('#verified').hidden = !stats.identical;
 }
 

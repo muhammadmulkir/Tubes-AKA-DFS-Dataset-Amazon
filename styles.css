@@ -74,7 +74,14 @@ tfoot th,tfoot td {padding-block:13px;font-weight:700;border-bottom:none;positio
 .table-wrap:not(.long) {flex:1}
 .table-wrap:not(.long) table {height:100%}
 .environment {color:#607089;font-size:.87rem;margin:14px 2px 21px}
-.graph {padding:22px 25px}
+.graph,.complexity {padding:22px 25px}
+.complexity-badge {font-weight:700;color:var(--primary);background:#eaf1ff;border-radius:999px;padding:7px 14px;white-space:nowrap}
+.complexity-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 14px}
+.complexity-grid>div {border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#f8faff}
+.complexity-grid strong {display:block;font-size:1.12rem;color:var(--ink);margin-bottom:3px}
+.complexity-grid span {display:block;font-size:.88rem;color:var(--muted);line-height:1.45}
+.complexity-total {font-size:.91rem;color:#50617a}
+.complexity-total strong {color:var(--ink)}
 .verified {font-size:.85rem;display:flex;align-items:center;gap:6px;color:#087a62;font-weight:700}
 .verified svg {width:17px;height:17px;background:#e1f8ef;border-radius:50%;stroke-width:2.5}
 .metrics {display:grid;grid-template-columns:1fr 1fr;gap:55px;margin:14px 0}
@@ -94,7 +101,7 @@ footer {margin:23px 1px 0;font-size:.84rem;color:#64768f}
   .stat strong {font-size:1.65rem}
   #results {grid-template-columns:minmax(0,1.4fr) minmax(345px,1fr)}
   td,th {padding-inline:13px}
-  .chart,.graph {padding-inline:18px}
+  .chart,.graph,.complexity {padding-inline:18px}
   .metrics {gap:30px}
   header p {font-size:.93rem}
   .control {align-items:flex-start;flex-direction:column;gap:4px}
@@ -129,7 +136,8 @@ footer {margin:23px 1px 0;font-size:.84rem;color:#64768f}
   .stat span svg {width:22px;height:22px}
   #notice {text-align:left;margin-top:0}
   #results {grid-template-columns:1fr}
-  .chart,.graph {padding:18px}
+  .chart,.graph,.complexity {padding:18px}
+  .complexity-grid {grid-template-columns:1fr}
   .averages {margin:16px 0 12px}
   .averages strong {font-size:1.45rem}
   .detail .panel-title {padding:17px 18px 14px}
@@ -156,7 +164,7 @@ footer {margin:23px 1px 0;font-size:.84rem;color:#64768f}
   .stat span svg {width:20px;height:20px}
   .stat strong {font-size:1.4rem}
   .panel,.stat {border-radius:13px}
-  .chart,.graph {padding:16px 14px}
+  .chart,.graph,.complexity {padding:16px 14px}
   .averages .series {font-size:.82rem;gap:6px}
   .averages>div+div {padding-left:11px}
   .averages strong {font-size:1.34rem}
@@ -167,7 +175,7 @@ footer {margin:23px 1px 0;font-size:.84rem;color:#64768f}
   td,th {padding-inline:12px}
   thead th {font-size:.79rem}
   table {font-size:.875rem}
-  .graph .panel-title {flex-wrap:wrap;gap:8px}
+  .graph .panel-title,.complexity .panel-title {flex-wrap:wrap;gap:8px}
   .metrics dl>div {gap:12px}
   .metrics dt,.metrics dd,#outsidePct,#isolatedPct {font-size:.855rem}
   .explanation {font-size:.88rem}

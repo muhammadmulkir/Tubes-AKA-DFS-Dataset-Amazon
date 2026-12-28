@@ -1,5 +1,4 @@
 <!doctype html>
-<<<<<<< HEAD
 <html lang="id">
 <head>
   <meta charset="utf-8">
@@ -103,18 +102,19 @@
     </div>
     <p class="explanation"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5h.01"/></svg><span>Semua simpul di luar komponen utama masih memiliki tetangga. Karena itu, jumlah simpul terisolasi adalah <b>0</b>.</span></p>
   </section>
+  <section hidden class="panel complexity" aria-labelledby="complexityTitle">
+    <div class="panel-title">
+      <h2 id="complexityTitle">Kompleksitas waktu DFS</h2>
+      <span class="complexity-badge">O(V + E)</span>
+    </div>
+    <div class="complexity-grid">
+      <div><strong>O(V)</strong><span>Setiap simpul dikunjungi satu kali</span></div>
+      <div><strong>O(E)</strong><span>Setiap sisi pada adjacency list diperiksa satu kali</span></div>
+      <div><strong>O(V + E)</strong><span>Total waktu DFS rekursif maupun iteratif</span></div>
+    </div>
+    <p class="complexity-total">Dengan graf ini: V + E = <span data-stat="vertices"></span> + <span data-stat="edges"></span> = <strong id="totalOps"></strong>.</p>
+  </section>
   <footer><span>Kelompok 4 · IF-49-11 · Telkom University</span><span>Analisis Kompleksitas Algoritma</span></footer>
 </main>
 </body>
-=======
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tubes AKA - DFS Dataset Amazon</title>
-  </head>
-  <body>
-    <script src="script.js"></script>
-  </body>
->>>>>>> origin/codeGraph
 </html>
