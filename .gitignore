@@ -1,1 +1,7 @@
+<<<<<<< HEAD
 __pycache__
+=======
+__pycache__/
+*.py[cod]
+.venv/
+>>>>>>> b65e1653cdfe75051f53d5196a5b29a424afa94d
